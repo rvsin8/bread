@@ -1,4 +1,6 @@
 # Bread - At a glance
+
+> Historical group learning project. Node 10, Express/MongoDB and React/Redux. Hosted Heroku links and UI recordings below are archival; availability is unverified. The routes are not production-ready: data ownership and authorization are not established. Do not deploy or use real financial information. A focused mock-route regression can be run with Node 20+: `node --test tests/expenses-delete.test.cjs`. It tests delete success/not-found/error paths without connecting to MongoDB, not authentication or end-to-end behavior.
 ### Bread is an organizational tool where users can form events with each-other and log expenses that are to be split up by others in the event. Centered around an event created by you a friend, Bread can keep track of expenses throughout the night - so you can focus on enjoying your time!
 
 <a href="https://mongo-bread.herokuapp.com/#/"><p align="center">Live Link</p></a>

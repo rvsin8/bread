@@ -47,9 +47,8 @@ router.delete("/delete/:expenseId", (req, res) => {
       }
       return res.send({ message: "Expenses successfully deleted" });
     })
-    .catch((err) => {
-      res.status(400).send({ message: "Could not delete expense" });
-      newExpense.save().then((expenses) => res.json(expenses));
+    .catch(() => {
+      return res.status(400).send({ message: "Could not delete expense" });
     });
 });
 
